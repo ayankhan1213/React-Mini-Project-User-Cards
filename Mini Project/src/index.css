@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: rgb(19 19 19 / 93%);
+  color: white;
+}
+
+.container {
+  width: 350px;
+  height: 340px;
+  border: 1.9px solid rgb(255, 255, 255);
+  border-radius: 6px;
+  margin: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.container img {
+  width: 150px;
+  border-radius: 50%;
+}
+
+.container p {
+  font-weight: 300;
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.container button {
+  padding: 7px 18px;
+  background-color: rgba(144, 238, 144, 0.813);
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.parent {
+  display: flex;
+  flex-wrap: wrap;
+}
